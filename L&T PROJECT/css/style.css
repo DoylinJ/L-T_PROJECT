@@ -1,0 +1,199 @@
+
+@font-face {
+  font-family: 'SuperFunky';
+  src: url('../assets/font/SuperFunky-lgmWw.ttf') format('truetype');
+}
+
+* {
+  cursor: url('../assets/images/cursor_resized-removebg-preview.png') 0 0, auto;
+}
+
+body {
+  font-family: 'SuperFunky', sans-serif;
+  color: #ff9899;
+  background-image: url('../assets/images/bg.png');
+  background-repeat: repeat;
+  background-size: auto;
+  background-position: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #9E6874;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  font-size: 1.3rem;
+  transition: font-size 0.3s ease;
+}
+p {
+            font-family: 'Poppins', sans-serif;
+            color: #9E6874;;
+        }
+.scrapbook-item {
+  border: 2px dashed #ff9899;
+  padding: 10px;
+  margin: 15px auto;
+  display: inline-block;
+  transform: rotate(-3deg);
+  transition: transform 0.3s ease;
+  background: #fff0f2;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+.featured article {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.scrapbook-item:nth-child(3n) {
+  transform: rotate(2deg);
+}
+.scrapbook-item:nth-child(4n) {
+  transform: rotate(-1.5deg);
+}
+.scrapbook-item img {
+  transition: transform 0.3s ease;
+  display: block;
+  margin: 0 auto 5px auto;
+  max-width: 150px;
+  height: auto;
+}
+.scrapbook-item img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+.name-tag {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  background-color: #ff9899;
+  color: #fff;
+  border-radius: 12px;
+  padding: 5px 10px;
+  text-align: center;
+  width: max-content;
+  margin: 0 auto 15px auto;
+  box-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+}
+
+.container {
+max-width: 900px;
+margin: 50px auto;
+padding: 20px;
+background: white;
+border: 3px dashed #ff9899;
+border-radius: 15px;
+text-align: center;
+}
+
+.scrapbook {
+ margin-top: 40px;
+display: flex;
+justify-content: space-between;
+
+}
+.scrapbook1-item {
+width: 30%;
+text-align: center;
+ }
+ .scrapbook-item img {
+width: 100%;
+font-family: 'Pacifico', cursive;
+border: 10px solid white;
+box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+transition: transform 0.3s ease;
+
+}
+.scrapbook1-item:nth-child(1) img {
+transform: rotate(-5deg);
+width: 250px;
+height: 250px;
+}
+.scrapbook1-item:nth-child(2) img {
+transform: rotate(3deg);
+width: 250px;
+height: 250px;
+}
+.scrapbook1-item:nth-child(3) img {
+transform: rotate(-2deg);
+width: 250px;
+height: 250px;
+}
+.name-tag1{
+font-family: 'SuperFunky', sans-serif;
+color: #ff9899;
+margin-top: 10px;
+text-align: center;
+}
+
+ h2{
+           font-family: 'SuperFunky', sans-serif;
+            color: #9E6874;;
+        }
+
+.intro-box {
+    background-color: white;
+    border: 2px dashed #9E6874;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    color: #823435;
+  }
+
+  .recipe-box {
+    background-color: white;
+    border: 2px dashed #9E6874;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    color: #823435;
+  }
+
+   form {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      border: 2px dashed #9E6874;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      font-family: 'Poppins', sans-serif;
+      resize: vertical;
+    }
+    button {
+      margin-top: 20px;
+      background-color: #9E6874;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      font-family: 'Poppins', sans-serif;
+    }
+    button:hover {
+      background-color: #823435;
+    }
+

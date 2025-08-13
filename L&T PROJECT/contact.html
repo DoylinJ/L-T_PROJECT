@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <title>Feedback Form</title>
+  <style>
+
+    h1 {
+      text-align: center;
+      color: #9E6874;
+      font-family: 'SuperFunky', sans-serif;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>Feedback Form</h1>
+
+  <form action="mailto: doylinjovita@gmail.com" method="post" enctype="text/plain">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required />
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="cupcake">Select Cupcake Flavor:</label>
+    <select id="cupcake" name="cupcake" required>
+      <option value="">-- Please choose --</option>
+      <option value="Mint Choco Chip">Mint Choco Chip</option>
+      <option value="Blackberry Berry Bliss">Blackberry Berry Bliss</option>
+      <option value="Raspberry Ripple">Raspberry Ripple</option>
+      <option value="Caramel Swirl">Caramel Swirl</option>
+      <option value="Strawberry Shortcake">Strawberry Shortcake</option>
+      <option value="Choco Delight">Choco Delight</option>
+      <option value="Vanilla Dream">Vanilla Dream</option>
+      <option value="Lemon Zest Muffin">Lemon Zest Muffin</option>
+    </select>
+
+    <label for="rating">Rate Your Experience (1 to 5):</label>
+    <select id="rating" name="rating" required>
+      <option value="">-- Please choose --</option>
+      <option value="1">1 - Poor</option>
+      <option value="2">2 - Fair</option>
+      <option value="3">3 - Good</option>
+      <option value="4">4 - Very Good</option>
+      <option value="5">5 - Excellent</option>
+    </select>
+
+    <label for="comments">Tell us more:</label>
+    <textarea id="comments" name="comments" rows="5" placeholder="Write your feedback here..."></textarea>
+
+    <button type="submit">Submit Feedback</button>
+  </form>
+
+</body>
+<footer>
+    <p style="text-align: center;">&copy Cupicakeyy 2025</p>
+  </footer>
+</html>
